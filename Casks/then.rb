@@ -1,6 +1,6 @@
 cask "then" do
-  version "1.4.0"
-  sha256 "ba8c01d6ddd0ffff1b37dfa7dcfe3e4ae6d4c02fe34bda6dfc0777a40867fc02"
+  version "1.4.1"
+  sha256 "bad71420f9e01cd2730484da47d1b79866af00078f978dc558d9418a1984fea8"
 
   url "https://github.com/SaranH8/homebrew-then/releases/download/v#{version}/THEN-v#{version}.dmg"
   name "THEN"
@@ -15,7 +15,9 @@ cask "then" do
   end
 
   caveats <<~EOS
-    THEN needs two permissions before it can fix typing:
+    THEN needs two permissions before it can fix typing. If either
+    is missing, THEN's menu shows "Permissions: Action Needed" —
+    click it and use each row's button to grant, or grant manually:
       System Settings -> Privacy & Security -> Accessibility
         (shown as "Device Control and Data Access" on newer macOS)
         -> turn THEN on
