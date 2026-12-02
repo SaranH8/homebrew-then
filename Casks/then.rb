@@ -1,6 +1,6 @@
 cask "then" do
-  version "1.4.5"
-  sha256 "c42980bc410daa18a74f81436fd776775ca9d2877f69a84459767d676f9035f2"
+  version "1.4.6"
+  sha256 "214fd30cced527203e089fea0fda1ce92735c2edd4a40788fff975e148d50a62"
 
   url "https://github.com/SaranH8/homebrew-then/releases/download/v#{version}/THEN-v#{version}.dmg"
   name "THEN"
@@ -24,9 +24,10 @@ cask "then" do
       System Settings -> Privacy & Security -> Input Monitoring
         -> turn THEN on (if THEN is listed there)
 
-    THEN is ad-hoc signed and the signature changes every build, so
-    after each upgrade macOS treats it as a new app: re-check both
-    toggles if THEN stops correcting.
+    Upgrading from 1.4.5 or earlier: the code-signing identity
+    changed in 1.4.6, so remove THEN from both lists above and re-add
+    it once. From 1.4.6 on the signature is stable, so later upgrades
+    keep both grants -- no need to remove and re-add again.
 
     A license is required: open THEN's menu, choose "Activate…", and
     enter the license email + serial key you received from Saran.
