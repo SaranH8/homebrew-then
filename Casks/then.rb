@@ -1,6 +1,6 @@
 cask "then" do
-  version "1.4.1"
-  sha256 "bad71420f9e01cd2730484da47d1b79866af00078f978dc558d9418a1984fea8"
+  version "1.4.2"
+  sha256 "2fcbaa256a351c103e6b6ae22a10ee950e8d77b83c29742409a5ac93e8221538"
 
   url "https://github.com/SaranH8/homebrew-then/releases/download/v#{version}/THEN-v#{version}.dmg"
   name "THEN"
